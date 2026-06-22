@@ -1,0 +1,5 @@
+selfie_segmenter.tflite
+__pycache__/
+*.pyc
+.venv/
+.env
